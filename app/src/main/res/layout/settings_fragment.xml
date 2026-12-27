@@ -424,6 +424,62 @@
                         android:text="Disable Xinput (Used for Exclusive M/KB support)"
                         android:layout_marginTop="8dp" />
 
+                    <LinearLayout
+                        android:id="@+id/LLGyroSettings"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="vertical">
+
+                        <CheckBox
+                            android:id="@+id/CBGyroMouse"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="0dp"
+                            android:text="Mouse Gyro (aim by tilting the phone)" />
+
+                        <TextView
+                            android:id="@+id/TVGyroSensitivityX"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp" />
+
+                        <SeekBar
+                            android:id="@+id/SBGyroSensitivityX"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:min="10"
+                            android:max="300" />
+
+                        <TextView
+                            android:id="@+id/TVGyroSensitivityY"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp" />
+
+                        <SeekBar
+                            android:id="@+id/SBGyroSensitivityY"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:min="10"
+                            android:max="300" />
+
+                        <CheckBox
+                            android:id="@+id/CBGyroInvertX"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="Invert X axis" />
+
+                        <CheckBox
+                            android:id="@+id/CBGyroInvertY"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="0dp"
+                            android:text="Invert Y axis" />
+
+                    </LinearLayout>
+
                 </LinearLayout>
 
                 <TextView
